@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio reto 2</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet"> 
+    </head>
+    <body class="bg-light d-flex align-items-center justify-content-center min-vh-100">
+
+        <div>
+            <div class="card border-0 shadow-sm p-4 bg-white rounded-3 mb-5" >
+                
+                <h1 class="text-center fw-bold fs-2 mb-4 text-success">
+                    EJERCICIO 2
+                </h1>
+                <form>
+
+                    <div class="form-floating mb-3">
+                        <select class="form-select" id="ruta">
+                            <option selected disabled value="">Seleccione una opción</option>
+                            <option value="1">Lima-Huánuco</option>
+                            <option value="2">Lima-Huancayo</option>
+                        </select>
+                        <label class="text-secondary">
+                            RUTA
+                        </label>
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <select class="form-select" id="calidad">
+                            <option selected disabled value="">Seleccione una opción</option>
+                            <option value="1">A</option>
+                            <option value="2">B</option>
+                            <option value="2">C</option>
+                        </select>
+                        <label class="text-secondary">
+                            CALIDAD
+                        </label>
+                    </div>
+
+                    <div class="form-floating mb-4">
+                        <input type="number" class="form-control" id="cantidad" placeholder="">
+                        <label class="text-secondary">
+                            Cantidad
+                        </label>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-success w-50" type="button" onclick="procesar()" >PROCESAR</button>
+                        <button class="btn btn-light w-50" type="button" onclick="limpiar()" >LIMPIAR</button>
+                    </div>
+
+                </form>    
+            </div>
+
+            <h5 class="fw-bold text-success mb-3 mt-3">Resultados del Proceso</h5>
+            <div class="table-responsive">
+                <table class="table table-striped align-middle m-0">
+                    <thead class="table-success text-success">
+                        <tr>
+                            <th scope="col">Concepto</th>
+                            <th scope="col" class="text-end">Valor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Importe de la compra</td>
+                            <td id="importeCompra" class="text-end fw-semibold">-</td>
+                        </tr>
+                        <tr>
+                            <td>Importe descuento</td>
+                            <td id="importeDescuento" class="text-end fw-semibold">-</td>
+                        </tr>
+                        <tr>
+                            <td>Importe a pagar</td>
+                            <td id="importePagar" class="text-end fw-semibold">-</td>
+                        </tr>
+                        <tr class="table-light">
+                            <td class="fw-bold text-success">Total a Pagar</td>
+                            <td id="importeTotal" class="text-end fw-bold text-success fs-5">S/. 0.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+        </div>
+        
+    </body>
+    <script src="js/functions.js"></script>
+</html>
